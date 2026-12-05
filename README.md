@@ -64,15 +64,18 @@
 
 ## AgentRouter vs other LLM gateways
 
-| | AgentRouter | Direct provider APIs | Typical self-hosted proxy |
-|---|---|---|---|
-| One key for all models | ✅ | ❌ (one per vendor) | ✅ (you maintain it) |
-| OpenAI-compatible endpoint | ✅ | Varies | ✅ |
-| No subscription, pay-as-you-go | ✅ | ✅ | ✅ (your infra cost) |
-| Managed uptime & routing | ✅ | ❌ | ❌ (you own it) |
-| Setup effort | Swap a base URL | Sign up × N | Deploy + maintain |
+AgentRouter is a **community-oriented hosted gateway** with an advertised free quota — best when free/pay-as-you-go access matters more than enterprise support. Here's how it compares on the axes buyers actually weigh (verify current pricing before committing — the market moves fast):
 
-AgentRouter is the "swap the base URL" option: you get the breadth of a multi-provider gateway without running the proxy yourself.
+| Gateway | Model access | Funding / fees | Best fit |
+|---|---|---|---|
+| **AgentRouter** | One key, multi-provider (Claude, GPT, DeepSeek, GLM, Gemini) | Pay-as-you-go, welcome + check-in credit | Free-quota experiments, one-key simplicity |
+| **OpenRouter** | Hundreds of models, many providers | Pass-through token prices + funding fee (~5.5% card) | Broadest catalog, routing depth |
+| **LLM Gateway** | 200+ models, 40+ providers | ~5% on credits, 0% BYOK, AGPLv3 self-host | BYOK / self-host control |
+| **Vercel AI Gateway** | Broad, inside Vercel | No token markup; processor fees may apply | Vercel-native apps |
+| **Direct provider APIs** | One vendor each | List price | Single-vendor, no proxy |
+| **Self-hosted proxy** (LiteLLM etc.) | You wire it (BYOK) | Your infra cost | Full control, you maintain it |
+
+**The AgentRouter pitch:** you get multi-provider breadth and an OpenAI-compatible endpoint without running a proxy or paying a funding markup — just swap the base URL. Source: [RouterPlex LLM gateway comparison](https://routerplex.com/blog/best-llm-gateways) (checked Aug 2026).
 
 ---
 
@@ -186,7 +189,7 @@ Yes. Point Claude Code (or Codex, OpenCode, Cline, etc.) at the AgentRouter base
 
 ## Keywords
 
-`AgentRouter` · `AgentRouter API` · `unified LLM API` · `OpenAI compatible API` · `one API key for all AI models` · `LLM gateway` · `Claude Code API` · `GPT-5.6 API` · `Claude Opus 5 API` · `GLM-5.3` · `DeepSeek V4 API` · `Gemini 4 API` · `free AI API credits` · `agentrouter.org`
+`AgentRouter` · `AgentRouter API` · `AgentRouter review` · `unified LLM API` · `OpenAI compatible API` · `one API key for all AI models` · `LLM gateway` · `OpenRouter alternative` · `Claude Code API` · `GPT-5.6 API` · `Claude Opus 5 API` · `GLM-5.3` · `DeepSeek V4 API` · `Gemini 4 API` · `free AI API credits` · `agentrouter.org`
 
 ---
 
