@@ -3,6 +3,7 @@
 **AgentRouter** is a unified LLM API gateway that gives you a single OpenAI-compatible endpoint for the world's top models — OpenAI GPT, Anthropic Claude, DeepSeek, Zhipu GLM, Google Gemini and more. One base URL, one key, one balance. No per-provider signups, no juggling five dashboards.
 
 > **Get started → [agentrouter.org/register](https://agentrouter.org/register?aff=U1iX)**
+> **Up to $200 in welcome credit** — stacks a daily check-in, referral credit, and a qualifying-GitHub-account bonus. Terms apply.
 > *Affiliate link — I may earn account credit if you sign up, at no extra cost to you.*
 
 ---
