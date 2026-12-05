@@ -1,5 +1,7 @@
 # AgentRouter — One API Key for Every Major AI Model (Claude, GPT, DeepSeek, GLM, Gemini)
 
+![AgentRouter — One API key. Every major AI model.](assets/banner.svg)
+
 **AgentRouter** is a unified LLM API gateway and OpenAI-compatible API that gives you one endpoint and one API key for the world's top AI models — Anthropic Claude, OpenAI GPT, DeepSeek, Zhipu GLM, Google Gemini and more. Replace your base URL, keep your existing code, and route every request through a single pay-as-you-go balance. No per-provider signups, no five dashboards, no subscription.
 
 > **Get started → [agentrouter.org/register](https://agentrouter.org/register?aff=U1iX)**
@@ -184,6 +186,15 @@ Claude (Opus 4.6–5), GPT-5.5/5.6, GLM-5.x, DeepSeek V4, Gemini 4, and more. Th
 
 ### Does it work with Claude Code?
 Yes. Point Claude Code (or Codex, OpenCode, Cline, etc.) at the AgentRouter base URL with your key — see the [docs](https://agentrouter.org/docs).
+
+### AgentRouter vs OpenRouter — which is better?
+OpenRouter has the broadest catalog and deepest provider routing but charges a funding fee (~5.5% on card top-ups). AgentRouter is the free-quota, one-key option with no funding markup — better for experiments and cost-sensitive work, narrower for niche models. Compare both before committing.
+
+### Is AgentRouter safe to use?
+It's a hosted gateway built on the open-source [new-api](https://github.com/QuantumNous/new-api) project. As with any third-party API gateway, don't send secrets you wouldn't send to a proxy, and review the [official terms](https://agentrouter.org) for data handling.
+
+### How do I get the up-to-$200 credit?
+The credit stacks a daily check-in, referral credit, and a qualifying-GitHub-account bonus. Sign up, then confirm current amounts and eligibility in the [console](https://agentrouter.org/console) — terms change.
 
 ---
 
