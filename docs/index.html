@@ -18,6 +18,43 @@
 <meta name="twitter:title" content="AgentRouter — One API Key for Every Major AI Model" />
 <meta name="twitter:description" content="Unified LLM API gateway — OpenAI-compatible. One key for Claude, GPT, DeepSeek, GLM, Gemini." />
 <meta name="twitter:image" content="https://adzkii-git.github.io/agentrouter/assets/og-card.png" />
+
+<!-- Structured data: WebSite + SoftwareApplication + FAQPage (mirrors visible FAQ verbatim) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://adzkii-git.github.io/agentrouter/#website",
+      "url": "https://adzkii-git.github.io/agentrouter/",
+      "name": "AgentRouter — One API Key for Every Major AI Model",
+      "description": "Unified LLM API gateway with an OpenAI-compatible endpoint: one API key for Claude, GPT, DeepSeek, GLM, Gemini."
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://adzkii-git.github.io/agentrouter/#software",
+      "name": "AgentRouter",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Any",
+      "url": "https://agentrouter.org",
+      "description": "Unified LLM API gateway with an OpenAI-compatible endpoint. One API key for Claude, GPT, DeepSeek, GLM, Gemini. Pay-as-you-go.",
+      "license": "https://github.com/adzkii-git/agentrouter/blob/main/LICENSE",
+      "sameAs": ["https://github.com/adzkii-git/agentrouter"]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://adzkii-git.github.io/agentrouter/#faq",
+      "mainEntity": [
+        {"@type":"Question","name":"Is AgentRouter free?","acceptedAnswer":{"@type":"Answer","text":"There's no subscription. New accounts get a welcome bonus plus daily check-in and referral credit, and you can stack up to $200 with a qualifying GitHub account. Beyond the credits it's pay-as-you-go."}},
+        {"@type":"Question","name":"Is it really one key for all providers?","acceptedAnswer":{"@type":"Answer","text":"Yes — routing is automatic by model name, so each request goes to the right provider without extra config."}},
+        {"@type":"Question","name":"Will it work with my current app?","acceptedAnswer":{"@type":"Answer","text":"If it works with the OpenAI API, it works here — just change the base URL to https://agentrouter.org/v1."}},
+        {"@type":"Question","name":"Does it work with Claude Code?","acceptedAnswer":{"@type":"Answer","text":"Yes. Point Claude Code (or Codex, OpenCode, Cline, and other OpenAI-compatible clients) at the AgentRouter base URL with your key."}}
+      ]
+    }
+  ]
+}
+</script>
 <style>
   :root { --bg:#0b1026; --fg:#e5e7ff; --muted:#a5b4fc; --accent:#22d3ee; --card:#ffffff14; }
   * { box-sizing:border-box; }
@@ -57,6 +94,18 @@
   -H "Authorization: Bearer $AGENTROUTER_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{"model":"claude-opus-4-6","messages":[{"role":"user","content":"Hello!"}]}'</pre>
+
+  <h2 style="font-size:22px">FAQ</h2>
+  <div class="faq">
+    <h3>Is AgentRouter free?</h3>
+    <p>There's no subscription. New accounts get a welcome bonus plus daily check-in and referral credit, and you can stack up to $200 with a qualifying GitHub account. Beyond the credits it's pay-as-you-go.</p>
+    <h3>Is it really one key for all providers?</h3>
+    <p>Yes — routing is automatic by model name, so each request goes to the right provider without extra config.</p>
+    <h3>Will it work with my current app?</h3>
+    <p>If it works with the OpenAI API, it works here — just change the base URL to <code>https://agentrouter.org/v1</code>.</p>
+    <h3>Does it work with Claude Code?</h3>
+    <p>Yes. Point Claude Code (or Codex, OpenCode, Cline, and other OpenAI-compatible clients) at the AgentRouter base URL with your key.</p>
+  </div>
 
   <footer>
     <p>AgentRouter is a community-oriented hosted gateway built on the open-source new-api project. <a href="https://github.com/adzkii-git/agentrouter">Source &amp; docs on GitHub</a>.</p>
