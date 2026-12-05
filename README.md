@@ -1,18 +1,35 @@
-# AgentRouter — One API Key for Every Major AI Model
+# AgentRouter — One API Key for Every Major AI Model (Claude, GPT, DeepSeek, GLM, Gemini)
 
-**AgentRouter** is a unified LLM API gateway that gives you a single OpenAI-compatible endpoint for the world's top models — OpenAI GPT, Anthropic Claude, DeepSeek, Zhipu GLM, Google Gemini and more. One base URL, one key, one balance. No per-provider signups, no juggling five dashboards.
+**AgentRouter** is a unified LLM API gateway and OpenAI-compatible API that gives you one endpoint and one API key for the world's top AI models — Anthropic Claude, OpenAI GPT, DeepSeek, Zhipu GLM, Google Gemini and more. Replace your base URL, keep your existing code, and route every request through a single pay-as-you-go balance. No per-provider signups, no five dashboards, no subscription.
 
 > **Get started → [agentrouter.org/register](https://agentrouter.org/register?aff=U1iX)**
 > **Up to $200 in welcome credit** — stacks a daily check-in, referral credit, and a qualifying-GitHub-account bonus. Terms apply.
+> *Affiliate link — I may earn account credit if you sign up, at no extra cost to you.*
 
+---
+
+## Table of contents
+
+- [Why AgentRouter](#why-agentrouter)
+- [What you get](#what-you-get)
+- [Supported models](#supported-models-examples)
+- [AgentRouter vs other LLM gateways](#agentrouter-vs-other-llm-gateways)
+- [Use cases](#use-cases)
+- [Supported clients and tools](#supported-clients-and-tools)
+- [Quick start](#quick-start)
+- [Available endpoints](#available-endpoints)
+- [Pricing and free credits](#pricing-and-free-credits)
+- [FAQ](#faq)
+- [Keywords](#keywords)
+- [License](#license)
 
 ---
 
 ## Why AgentRouter
 
 - **One endpoint, every model.** Point your existing OpenAI client at `https://agentrouter.org/v1` and swap the model name. That's the whole migration.
-- **OpenAI / Anthropic compatible.** Drop-in for the OpenAI SDK, `@ai-sdk/openai-compatible`, Anthropic `/v1/messages`, and more.
-- **Pay as you go.** No subscription. New accounts get a **$1 welcome bonus**, and there's a daily check-in credit plus referral credit.
+- **OpenAI / Anthropic compatible.** Drop-in for the OpenAI SDK, `@ai-sdk/openai-compatible`, and Anthropic `/v1/messages` — no rewrite required.
+- **Pay as you go.** No subscription. New accounts get a **$1 welcome bonus**, plus daily check-in and referral credit.
 - **Works with the tools you already use.** Claude Code, Codex, OpenCode, Cline, Roo Code, Kilo Code, Qwen Code, Gemini CLI, and any OpenAI-compatible client.
 - **Built on open source.** AgentRouter runs on the open-source [new-api](https://github.com/QuantumNous/new-api) project (a fork of [One API](https://github.com/songquanpeng/one-api)) — a transparent, community-driven gateway.
 
@@ -42,6 +59,35 @@
 | Gemini 4 (carbon / neon) | Google | — | Multimodal, long context |
 
 *Model catalog and capacity change; check the [live model list](https://agentrouter.org/console) in the console.*
+
+---
+
+## AgentRouter vs other LLM gateways
+
+| | AgentRouter | Direct provider APIs | Typical self-hosted proxy |
+|---|---|---|---|
+| One key for all models | ✅ | ❌ (one per vendor) | ✅ (you maintain it) |
+| OpenAI-compatible endpoint | ✅ | Varies | ✅ |
+| No subscription, pay-as-you-go | ✅ | ✅ | ✅ (your infra cost) |
+| Managed uptime & routing | ✅ | ❌ | ❌ (you own it) |
+| Setup effort | Swap a base URL | Sign up × N | Deploy + maintain |
+
+AgentRouter is the "swap the base URL" option: you get the breadth of a multi-provider gateway without running the proxy yourself.
+
+---
+
+## Use cases
+
+- **AI coding agents** — route Claude Code, Codex, or OpenCode through one key and one balance.
+- **Multi-model apps** — call GPT for one task and Claude for another without managing two SDKs.
+- **Cost-sensitive batch jobs** — pick a cheaper model (e.g. DeepSeek Flash) per request.
+- **Prototyping** — try several frontier models with a single integration and a small credit balance.
+
+---
+
+## Supported clients and tools
+
+Claude Code · Codex · OpenCode · Cline · Roo Code · Kilo Code · Qwen Code · Gemini CLI · Crush · any OpenAI-compatible SDK (`openai`, `@ai-sdk/openai-compatible`, LangChain, LlamaIndex, …).
 
 ---
 
@@ -111,19 +157,36 @@ AgentRouter speaks the OpenAI and Anthropic wire formats:
 
 ---
 
+## Pricing and free credits
+
+- **Pay-as-you-go** — no subscription; you're billed per token against a single balance.
+- **New-user credit** — a **$1 welcome bonus** plus daily check-in and referral credit (up to **$200** with a qualifying GitHub account; terms apply).
+- **Per-model pricing** varies — see the [console](https://agentrouter.org/console) for current rates.
+
+---
+
 ## FAQ
 
-**Is it really one key for all providers?** Yes — routing is automatic by model name (e.g. `claude*` → Anthropic, `deepseek*` → DeepSeek, `glm*`/`moonshot*` → their providers, everything else → OpenAI format).
+### Is AgentRouter free?
+There's no subscription. New accounts get a welcome bonus plus daily check-in and referral credit, and you can stack up to $200 with a qualifying GitHub account. Beyond the credits it's pay-as-you-go.
 
-**Do I need a subscription?** No. It's pay-as-you-go with a welcome bonus and daily check-in credit.
+### Is it really one key for all providers?
+Yes — routing is automatic by model name (e.g. `claude*` → Anthropic, `deepseek*` → DeepSeek, `glm*`/`moonshot*` → their providers, everything else → OpenAI format).
 
-**Will it work with my current app?** If it works with the OpenAI API, it works here — just change the base URL.
+### Will it work with my current app?
+If it works with the OpenAI API, it works here — just change the base URL to `https://agentrouter.org/v1`.
+
+### Which models can I use?
+Claude (Opus 4.6–5), GPT-5.5/5.6, GLM-5.x, DeepSeek V4, Gemini 4, and more. The catalog changes; check the [live model list](https://agentrouter.org/console).
+
+### Does it work with Claude Code?
+Yes. Point Claude Code (or Codex, OpenCode, Cline, etc.) at the AgentRouter base URL with your key — see the [docs](https://agentrouter.org/docs).
 
 ---
 
 ## Keywords
 
-`AgentRouter` · `AgentRouter API` · `unified LLM API` · `OpenAI compatible API` · `one API key for all AI models` · `LLM gateway` · `Claude Code API` · `GPT-5.6 API` · `Claude Opus 5 API` · `GLM-5.3` · `DeepSeek V4 API` · `free AI API credits` · `agentrouter.org`
+`AgentRouter` · `AgentRouter API` · `unified LLM API` · `OpenAI compatible API` · `one API key for all AI models` · `LLM gateway` · `Claude Code API` · `GPT-5.6 API` · `Claude Opus 5 API` · `GLM-5.3` · `DeepSeek V4 API` · `Gemini 4 API` · `free AI API credits` · `agentrouter.org`
 
 ---
 
