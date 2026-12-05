@@ -1,0 +1,9 @@
+# secrets / local env
+.env
+*.key
+AGENTROUTER_API_KEY
+
+# python
+__pycache__/
+*.pyc
+.venv/
