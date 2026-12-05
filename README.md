@@ -1,6 +1,12 @@
 # AgentRouter — One API Key for Every Major AI Model (Claude, GPT, DeepSeek, GLM, Gemini)
 
-![AgentRouter — One API key. Every major AI model.](assets/banner.svg)
+![AgentRouter — One key. Every major AI model.](assets/og-card.png)
+
+<!--
+  Social / OG card: assets/og-card.png (1280×640 PNG, rendered from assets/banner.svg).
+  GitHub and Google do not render SVG for og:image; the PNG is the canonical social card.
+  Keep assets/banner.svg as the editable source of truth.
+-->
 
 **AgentRouter** is a unified LLM API gateway and OpenAI-compatible API that gives you one endpoint and one API key for the world's top AI models — Anthropic Claude, OpenAI GPT, DeepSeek, Zhipu GLM, Google Gemini and more. Replace your base URL, keep your existing code, and route every request through a single pay-as-you-go balance. No per-provider signups, no five dashboards, no subscription.
 
