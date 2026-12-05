@@ -6,7 +6,6 @@
 
 > **Get started → [agentrouter.org/register](https://agentrouter.org/register?aff=U1iX)**
 > **Up to $200 in welcome credit** — stacks a daily check-in, referral credit, and a qualifying-GitHub-account bonus. Terms apply.
-> *Affiliate link — I may earn account credit if you sign up, at no extra cost to you.*
 
 ---
 
@@ -208,4 +207,4 @@ The credit stacks a daily check-in, referral credit, and a qualifying-GitHub-acc
 
 MIT — see [LICENSE](LICENSE).
 
-[Sign up for AgentRouter](https://agentrouter.org/register?aff=U1iX) · *affiliate link, may earn credit.*
+[Sign up for AgentRouter](https://agentrouter.org/register?aff=U1iX) · *affiliate link.*
