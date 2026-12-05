@@ -18,6 +18,19 @@
 
 ---
 
+## What you get
+
+| Perk | Detail |
+|---|---|
+| **Welcome credit** | Up to **$200** with a qualifying GitHub account |
+| **Daily check-in** | **$25/day** credit |
+| **Referral credit** | **$50** per referral |
+| **Stacking** | All three stack |
+
+*Amounts and eligibility per AgentRouter's current terms — confirm in the [console](https://agentrouter.org/console).*
+
+---
+
 ## Supported models (examples)
 
 | Model | Provider | Context | Good for |
