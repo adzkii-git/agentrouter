@@ -2,13 +2,14 @@
   "provider": {
     "agentrouter": {
       "npm": "@ai-sdk/openai-compatible",
+      "name": "AgentRouter",
       "options": {
-        "baseURL": "https://agentrouter.org/v1"
+        "baseURL": "https://agentrouter.org/v1",
+        "apiKey": "{env:AGENTROUTER_API_KEY}"
       },
       "models": {
-        "claude-opus-4-6": {},
-        "gpt-5.5": {},
-        "glm-5.2": {}
+        "deepseek-v4.1-flash": { "name": "DeepSeek V4.1 Flash" },
+        "glm-5.3-flash": { "name": "GLM 5.3 Flash" }
       }
     }
   }
