@@ -8,6 +8,25 @@ and the project adheres to [Semantic Versioning](https://semver.org/).
 
 - Repo social preview image (pending token with Administration: write, or manual set).
 
+## [10.0.0] - 2026-12-05
+
+### Added
+- `examples/quickstart_anthropic.py` — Anthropic-surface quick start (bare
+  domain, NO `/v1`; the #1 setup gotcha).
+- `examples/claude-code/` — Claude Code `settings.local.json` template +
+  setup guide (no-`/v1` rule, model rotation, UA-gated smoke test).
+- `examples/aider/` — one-key Aider setup (CLI flags + `aider.conf.yml`).
+- Profile identity: display name, bio, and blog link on the GitHub profile.
+
+### Changed
+- `examples/opencode.json` — richer verified config (named models,
+  `{env:AGENTROUTER_API_KEY}` key injection, `glm-5.3-flash`).
+- `examples/README.md` — index now covers both API surfaces and every
+  example file.
+- README keywords section trimmed to high-intent phrases (anti-stuffing;
+  keyword-farm footprints read as SEO manipulation to mods and reviewers).
+
+
 ## [8.2.0] - 2026-12-05
 
 ### Added
