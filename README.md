@@ -205,7 +205,7 @@ The credit stacks a daily check-in, referral credit, and a qualifying-GitHub-acc
 
 ## Keywords
 
-`AgentRouter` · `AgentRouter API` · `AgentRouter review` · `unified LLM API` · `OpenAI compatible API` · `one API key for all AI models` · `LLM gateway` · `OpenRouter alternative` · `Claude Code API` · `GPT-5.6 API` · `Claude Opus 5 API` · `GLM-5.3` · `DeepSeek V4 API` · `Gemini 4 API` · `free AI API credits` · `agentrouter.org`
+`AgentRouter` · `unified LLM API gateway` · `OpenAI-compatible endpoint` · `OpenRouter alternative` · `one API key for every AI model` · `Claude Code API`
 
 ---
 
