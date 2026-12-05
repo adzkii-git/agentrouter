@@ -1,6 +1,6 @@
 # AgentRouter — One API Key for Every Major AI Model (Claude, GPT, DeepSeek, GLM, Gemini)
 
-![AgentRouter — One key. Every major AI model.](assets/og-card.png)
+[![AgentRouter — One key. Every major AI model.](assets/og-card.png)](https://agentrouter.org/register?aff=U1iX)
 
 <!--
   Social / OG card: assets/og-card.png (1280×640 PNG, rendered from assets/banner.svg).
