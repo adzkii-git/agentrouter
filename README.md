@@ -215,6 +215,7 @@ The credit stacks a daily check-in, referral credit, and a qualifying-GitHub-acc
 - **GitHub Gist** — https://gist.github.com/adzkii-git/fd0fef30931adf57c5b4c8a6512c1158
 - **Dev.to** — https://dev.to/adzkii/free-starter-credits-for-claude-code-opencode-2-minute-agentrouter-setup-5d9i
 - **Telegraph** — https://telegra.ph/Free-Starter-Credits-for-Claude-Code--OpenCode-2-Minute-AgentRouter-Setup-12-05
+- **GitLab snippet** — https://gitlab.com/-/snippets/6099105
 - **Repo** — https://github.com/adzkii-git/agentrouter (v10.0.0 examples)
 - **Get started** — https://agentrouter.org/register?aff=U1iX
 <!-- MIRRORS:END -->
