@@ -212,8 +212,8 @@ The credit stacks a daily check-in, referral credit, and a qualifying-GitHub-acc
 <!-- MIRRORS:BEGIN (managed by publish.py --mirrors; do not edit inside) -->
 ## Mirrors & copy-paste configs
 
-- **Dev.to** — https://dev.to/adzkii/claude-code-quota-bottlenecks-multi-provider-routing-2-minute-diagnostics-lc4
-- **Telegraph** — https://telegra.ph/Claude-Code-quota-bottlenecks-multi-provider-routing--2-minute-diagnostics-12-06
+- **Dev.to** — https://dev.to/adzkii/copy-paste-configs-opencode-claude-code-aider-402404-fixes-2358
+- **Telegraph** — https://telegra.ph/Copy-paste-configs-OpenCode-Claude-Code-Aider--402404-fixes-12-06
 - **Repo** — https://github.com/adzkii-git/agentrouter (v10.0.0 examples)
 - **Get started** — https://agentrouter.org/register?aff=U1iX
 <!-- MIRRORS:END -->
