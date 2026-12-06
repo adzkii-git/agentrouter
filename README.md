@@ -212,8 +212,9 @@ The credit stacks a daily check-in, referral credit, and a qualifying-GitHub-acc
 <!-- MIRRORS:BEGIN (managed by publish.py --mirrors; do not edit inside) -->
 ## Mirrors & copy-paste configs
 
-- **Dev.to** — https://dev.to/adzkii/copy-paste-configs-opencode-claude-code-aider-402404-fixes-2358
-- **Telegraph** — https://telegra.ph/Copy-paste-configs-OpenCode-Claude-Code-Aider--402404-fixes-12-06
+- **GitHub Gist** — https://gist.github.com/adzkii-git/fd0fef30931adf57c5b4c8a6512c1158
+- **Dev.to** — https://dev.to/adzkii/free-starter-credits-for-claude-code-opencode-2-minute-agentrouter-setup-5d9i
+- **Telegraph** — https://telegra.ph/Free-Starter-Credits-for-Claude-Code--OpenCode-2-Minute-AgentRouter-Setup-12-05
 - **Repo** — https://github.com/adzkii-git/agentrouter (v10.0.0 examples)
 - **Get started** — https://agentrouter.org/register?aff=U1iX
 <!-- MIRRORS:END -->
